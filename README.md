@@ -89,19 +89,6 @@
 
 ---
 
-# 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kalolaTej&theme=github_dark"/>
-
-<br><br>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kalolaTej&theme=github_dark"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kalolaTej&theme=github_dark"/>
-
-</div>
 
 ---
 
